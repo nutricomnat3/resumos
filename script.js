@@ -9,7 +9,7 @@ const CHAVE_PEDIDO = "resunutri-pedido";
 let amostrasAbertas = [];
 let amostraAtual = 0;
 
-console.log("Resunutri - V.20261210.8");
+console.log("Resunutri - V.20261210.9");
 
 const $ = id => document.getElementById(id);
 const moeda = valor => valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -216,24 +216,20 @@ function montarMensagem() {
   const formaPagamento = document.querySelector('input[name="formaPagamento"]:checked').value;
   const parcelas = formaPagamento === "Cartão de Crédito" ? ` (${$("qtdParcelas").value}x)` : "";
 
-  const hora = new Date().getHours();
-  const saudacao = hora >= 5 && hora < 12 ? "Bom dia!" : hora >= 12 && hora < 18 ? "Boa tarde!" : "Boa noite!";
+  const itens = itensSelecionados();
 
   return [
-    saudacao,
+    "Oii, Nat! ✨",
     "",
-    "Gostaria de comprar os seguintes materiais ♥:",
-    ...itensSelecionados().map(p => `- *${p.title}* - ${moeda(p.price)}`),
+    "🛒 *Novo pedido Resunutri*",
     "",
-    `Total: ${moeda(totalPedido())}`,
+    `*Materiais (${itens.length}):*`,
+    ...itens.map((p, i) => `${i + 1}. ✅ ${p.title}: ${moeda(p.price)}`),
     "",
-    `Forma de pagamento escolhida: *${formaPagamento}*${parcelas}`,
+    `*Total:* ${moeda(totalPedido())}`,
+    `*Pagamento:* ${formaPagamento}${parcelas}`,
     "",
-    "OBS: *Não se preocupe, responderei a sua mensagem assim que eu estiver disponível no WhatsApp!* 🌼",
-    "",
-    "Minhas redes sociais ♥:",
-    "*Instagram:* instagram.com/natalyamirandanutri",
-    "*TikTok:* tiktok.com/@nutricomnat"
+    "Aguardo os dados para pagamento 😊🤍"
   ].join("\n");
 }
 
