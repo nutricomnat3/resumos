@@ -1,250 +1,353 @@
 <!DOCTYPE html>
-
 <html lang="pt-br">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta name="theme-color" content="#123d2a" />
+  <title>Resunutri | Materiais de Nutrição</title>
+  <meta name="description" content="Resumos, mapas mentais e guias de Nutrição em PDF, feitos para estudantes." />
   <link rel="icon" href="src/media/site/favicon.ico" type="image/x-icon">
-  <title>Resumos Nutrição</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="style.css" rel="stylesheet" />
-
-  <!-- JS Bootstrap com Popper (necessário para modal funcionar) -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- Open Graph básico (usado pelo WhatsApp) -->
-  <meta property="og:title" content="Nutri com Nat">
-  <meta property="og:description" content="Estudante apaixonada por Nutrição.">
+  <meta property="og:title" content="Resunutri">
+  <meta property="og:description" content="Resumos, mapas mentais e guias de Nutrição em PDF.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nutricomnat3.github.io/resumos/">
   <meta property="og:image"
-    content="https://raw.githubusercontent.com/nutricomnat3/resumos/refs/heads/main/src/media/site/logo-nutricomnat.png">
+    content="https://nutricomnat3.github.io/resumos/src/media/site/preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:site_name" content="NutriComNat">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Resunutri">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1TNX1QTM8Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-1TNX1QTM8Y');
+  </script>
 </head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1TNX1QTM8Y"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
-
-  gtag('config', 'G-1TNX1QTM8Y');
-</script>
-
 <body>
-  <div class="site-shell">
+  <header class="hero">
     <div class="container">
-      <section class="intro-section px-4 py-5">
-        <div class="intro-container">
-          <div class="intro-texto">
-            <h6 class="intro-subtitle text-top">Sejam bem-vindos</h6>
-            <h1 class="intro-title text-top">Aos meus<br />materiais!</h1>
-            <!-- <p class="intro-text text-top">Materiais em PDF da área <u>da Saúde e Nutrição.</u></p> -->
-            <p class="intro-text text-top">Domine a Nutrição de forma <u>prática e organizada</u>:</p>
-            <!-- <p class="intro-text text-top">Te garanto <em><strong>notas máximas</strong></em> nas disciplinas!</p> -->
-            <!-- <br> -->
-            <p class="intro-text text-top">Resumos, mapas mentais, guias e materiais criados para ajudar estudantes a
-              aprenderem mais rápido e se sentir seguro nas provas, estágios e atendimentos.</p>
-          </div>
-          <div class="intro-logo">
-            <img alt="Logo Resunutri" class="img-fluid rounded-4 shadow" src="src/media/site/logo-nutricomnat.png" />
+      <nav class="topbar">
+        <a class="brand" href="#">
+          <img src="src/media/otimizadas/logo.png" alt="" width="44" height="44" />
+          <span>resu<strong>nutri</strong></span>
+        </a>
+        <div class="topbar-links">
+          <a href="#catalogo">Materiais</a>
+          <a href="#como-comprar">Como comprar</a>
+          <a href="#sobre">Sobre</a>
+        </div>
+        <a class="author" href="#sobre">
+          <span>Por <strong>Natálya Caroline</strong></span>
+          <img src="src/media/otimizadas/natalya.jpg" alt="Foto de Natálya Caroline" width="52" height="52" />
+        </a>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <h1>Domine a Nutrição de forma <em>prática e organizada</em></h1>
+          <p>Resumos, mapas mentais e guias em PDF para você aprender mais rápido e se sentir seguro nas provas,
+            estágios e atendimentos.</p>
+          <div class="hero-actions">
+            <a class="btn-gold" href="#catalogo">Ver materiais</a>
+            <a class="btn-outline-gold" href="#combos">Ver combos</a>
           </div>
         </div>
-      </section>
-
-      <div class="text-center mb-4 destaque-wrapper">
-        <img alt="Imagem de destaque" class="img-fluid rounded shadow img-destaque"
-          src="src/media/site/img-destaque.png" />
+        <!-- A imagem só é baixada em telas grandes -->
+        <picture class="hero-picture">
+          <source media="(min-width: 992px)" srcset="src/media/otimizadas/destaque.jpg">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Material digital em PDF: resumos de Nutrição e Saúde" />
+        </picture>
       </div>
+    </div>
+  </header>
 
-      <section class="how-to-section text-center mb-5 px-3">
-        <h2 class="fw-bold mb-3">Como adquirir?</h2>
-        <p>
-          Selecione os produtos desejados, e clique no botão de <strong><a class="link-opacity-100"
-              href="#btn-finalizar">"finalizar pedido"</a></strong>
-        </p>
-        <p>
-          No WhatsApp, lhe enviarei os dados para pagamento, e após realizado, enviarei os resumos em poucos
-          minutos<br />
-        </p>
-      </section>
-
-      <!-- Lista de resumos -->
-      <section class="products-section">
-        <header class="text-center mb-3">
-          <h3 class="fw-bold">Escolha seus Resumos:</h3>
-        </header>
-        <div class="search-bar text-center mb-4"><input class="form-control search-input" id="search-input"
-            placeholder="Buscar resumo..." type="text" /></div>
-        <div class="row" id="resumos-list"></div> <!-- Div responsavel pela listagem dos produtos -->
-      </section>
-
-    </div> <!-- Fecha a div.container principal -->
-  </div>
-  <div class="container-fim px-0">
-    <div class="container">
-      <div class="total-display mt-3">
-        Total: <span id="total">R$ 0,00</span>
+  <main>
+    <section class="section section-combos" id="combos">
+      <div class="container">
+        <h2 class="section-title">Combos em destaque</h2>
+        <p class="section-subtitle">Mais materiais por um preço menor.</p>
+        <div class="combo-wrapper">
+          <button type="button" class="combo-arrow prev" id="combo-prev" aria-label="Ver combo anterior" hidden>&#8249;</button>
+          <div class="combo-list" id="combo-list"></div>
+          <button type="button" class="combo-arrow next" id="combo-next" aria-label="Ver próximo combo" hidden>&#8250;</button>
+        </div>
       </div>
+    </section>
 
-      <div class="text-center mt-3">
-        <button class="btn-finalizar" id="btn-finalizar" onclick="mostrarResumoPedido()">
-          Finalizar Pedido no WhatsApp
-        </button>
-      </div>
-
-      <br>
-      <section class="text-center mb-5 px-3">
-        <h3>Feedback 💚:</h3>
-        <div id="meuCarrossel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel"
-          data-bs-interval="4000" data-bs-pause="hover" data-bs-wrap="true">
-
-          <!-- Indicadores dinâmicos -->
-          <div class="carousel-indicators" id="carouselIndicators"></div>
-
-          <!-- Slides dinâmicos -->
-          <div class="carousel-inner" id="carouselInner"></div>
-
-          <!-- Controles -->
-          <button class="carousel-control-prev" type="button" data-bs-target="#meuCarrossel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-            <span class="visually-hidden">Anterior</span>
+    <section class="section section-areas" id="areas">
+      <div class="container narrow">
+        <h2 class="section-title">O que você quer estudar?</h2>
+        <p class="section-subtitle">Toque em uma área para filtrar os materiais.</p>
+        <div class="area-grid">
+          <button type="button" class="area-card area-fundamentos" data-filter="fundamentos" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5zm0 0v13"/></svg>
+            <strong>Fundamentos da Nutrição</strong>
+            <span>Aprenda os conteúdos essenciais.</span>
+            <b aria-hidden="true">&#8250;</b>
           </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#meuCarrossel" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-            <span class="visually-hidden">Próximo</span>
+          <button type="button" class="area-card area-avancado" data-filter="avancado" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"/></svg>
+            <strong>Nutrição do básico ao avançado</strong>
+            <span>Amplie e conecte seus conhecimentos.</span>
+            <b aria-hidden="true">&#8250;</b>
+          </button>
+          <button type="button" class="area-card area-atendimento" data-filter="atendimento" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-3M9 3h6v3H9zM9 11h.01M12 11h4M9 16h.01M12 16h4"/></svg>
+            <strong>Atendimento nutricional e estágios</strong>
+            <span>Prepare-se para a prática profissional.</span>
+            <b aria-hidden="true">&#8250;</b>
+          </button>
+          <button type="button" class="area-card area-saude" data-filter="saude" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3 14.5 3 8.8A4.8 4.8 0 0 1 12 6.4a4.8 4.8 0 0 1 9 2.4C21 14.5 12 20 12 20zM4 12h4l2-3 3 6 2-3h5"/></svg>
+            <strong>Ciências da saúde</strong>
+            <span>Conheça o organismo humano.</span>
+            <b aria-hidden="true">&#8250;</b>
           </button>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <div class="accordion" id="accordionPanelsStayOpenExample">
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="panelsStayOpen-headingOne">
-            <button aria-controls="panelsStayOpen-collapseOne" aria-expanded="true" class="accordion-button"
-              data-bs-target="#panelsStayOpen-collapseOne" data-bs-toggle="collapse" type="button">
-              Quem sou eu?
-            </button>
-          </h2>
-          <div aria-labelledby="panelsStayOpen-headingOne" class="accordion-collapse collapse show"
-            id="panelsStayOpen-collapseOne">
-            <div class="accordion-body">
-              Meu nome é <strong>Natálya Caroline</strong>, tenho 22 anos, moro em Recife-PE e sou <strong>estudante do
-                último período de
-                Nutrição</strong>. Crio resumos desde o início da faculdade como uma forma de tornar
-              os estudos mais práticos, didáticos e eficientes para a memória. O que começou como uma estratégia pessoal
-              de aprendizado, hoje se transformou em um projeto que compartilho com vocês — com conteúdos pensados para
-              facilitar a sua rotina de estudos também!
-            </div>
+    <section class="section" id="catalogo">
+      <div class="container">
+        <h2 class="section-title">Escolha seus materiais</h2>
+        <p class="section-subtitle">Toque em "Ver por dentro" para conhecer cada material antes de comprar.</p>
+
+        <div class="toolbar">
+          <input class="search-input" id="search-input" type="search" placeholder="Buscar material..."
+            aria-label="Buscar material" />
+          <div class="filters" id="filters" role="group" aria-label="Filtrar por categoria">
+            <button type="button" class="filter active" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="filter" data-filter="combo" aria-pressed="false">Combos</button>
+            <button type="button" class="filter" data-filter="lancamento" aria-pressed="false">Lançamentos</button>
           </div>
         </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
-            <button aria-controls="panelsStayOpen-collapseTwo" aria-expanded="false" class="accordion-button collapsed"
-              data-bs-target="#panelsStayOpen-collapseTwo" data-bs-toggle="collapse" type="button">
-              Quais formas de pagamento?
-            </button>
-          </h2>
-          <div aria-labelledby="panelsStayOpen-headingTwo" class="accordion-collapse collapse"
-            id="panelsStayOpen-collapseTwo">
-            <div class="accordion-body">
-              <ul>
-                <li><strong>Pix</strong></li>
-                <li><strong>Cartão de Crédito</strong> *</li>
-              </ul>
 
-              As duas formas de pagamento são enviadas diretamente pelo WhatsApp — seja a Chave PIX ou o link de
-              pagamento no cartão de crédito.<br /><br />
+        <p class="filter-status" id="filter-status" aria-live="polite" hidden></p>
+        <div class="product-grid" id="resumos-list"></div>
+        <p class="empty-message" id="empty-message" hidden>Nenhum material encontrado.</p>
+      </div>
+    </section>
 
-              * Pagamento através de link (InfinitePay) com acréscimo da própria maquininha virtual, e podendo ser
-              parcelado
+    <section class="section section-soft" id="como-comprar">
+      <div class="container">
+        <h2 class="section-title">Como comprar</h2>
+        <ol class="steps">
+          <li><strong>Escolha</strong><span>Adicione os materiais que você quer.</span></li>
+          <li><strong>Envie o pedido</strong><span>Toque em "Finalizar pedido" e envie pelo WhatsApp.</span></li>
+          <li><strong>Receba</strong><span>Após o pagamento, os arquivos chegam em poucos minutos.</span></li>
+        </ol>
+      </div>
+    </section>
 
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Quem já usou</h2>
+        <div class="feedback-list">
+          <img src="src/media/otimizadas/feedback_1.jpg" alt="Depoimento de cliente 1" loading="lazy" />
+          <img src="src/media/otimizadas/feedback_2.jpg" alt="Depoimento de cliente 2" loading="lazy" />
+          <img src="src/media/otimizadas/feedback_3.jpg" alt="Depoimento de cliente 3" loading="lazy" />
+          <img src="src/media/otimizadas/feedback_4.jpg" alt="Depoimento de cliente 4" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="sobre">
+      <div class="container narrow">
+        <h2 class="section-title">Quem sou eu</h2>
+        <p class="about">Meu nome é <strong>Natálya Caroline</strong>, tenho 23 anos, moro em Recife-PE e sou
+          <strong>estudante do último período de Nutrição</strong>. Crio resumos desde o início da faculdade como uma
+          forma de tornar os estudos mais práticos, didáticos e eficientes para a memória. O que começou como uma
+          estratégia pessoal de aprendizado, hoje se transformou em um projeto que compartilho com vocês, com conteúdos
+          pensados para facilitar a sua rotina de estudos também!
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <h2 class="section-title">Perguntas frequentes</h2>
+        <div class="accordion" id="faq">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#faq-pagamento" aria-expanded="false" aria-controls="faq-pagamento">
+                Quais formas de pagamento?
+              </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="faq-pagamento" data-bs-parent="#faq">
+              <div class="accordion-body">
+                <p><strong>Pix</strong> ou <strong>Cartão de Crédito</strong>*. A chave Pix ou o link de pagamento são
+                  enviados diretamente pelo WhatsApp.</p>
+                <p class="mb-0">* Pagamento através de link (InfinitePay) com acréscimo da própria maquininha virtual,
+                  podendo ser parcelado.</p>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="panelsStayOpen-headingThree">
-            <button aria-controls="panelsStayOpen-collapseThree" aria-expanded="false"
-              class="accordion-button collapsed" data-bs-target="#panelsStayOpen-collapseThree"
-              data-bs-toggle="collapse" type="button">
-              Como eu envio os arquivos após pagamento?
-            </button>
-          </h2>
-          <div aria-labelledby="panelsStayOpen-headingThree" class="accordion-collapse collapse"
-            id="panelsStayOpen-collapseThree">
-            <div class="accordion-body">
-              Assim que o pagamento for confirmado, o envio dos resumos é feito imediatamente, no mesmo minuto! Você
-              escolhe o canal que preferir para recebê-los — seja pelo WhatsApp, e-mail ou Telegram — e eu cuido de
-              entregar tudo rapidinho por lá.
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#faq-envio" aria-expanded="false" aria-controls="faq-envio">
+                Como recebo os arquivos?
+              </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="faq-envio" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Assim que o pagamento for confirmado, o envio é feito imediatamente. Você escolhe o canal que preferir:
+                WhatsApp, e-mail ou Telegram.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#faq-uso" aria-expanded="false" aria-controls="faq-uso">
+                Posso compartilhar o material?
+              </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="faq-uso" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Não. O material é de uso pessoal de quem comprou. Compartilhar, revender ou publicar os arquivos é proibido pela Lei de Direitos Autorais (Lei nº 9.610/1998).
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#faq-problema" aria-expanded="false" aria-controls="faq-problema">
+                E se eu tiver algum problema com o arquivo?
+              </button>
+            </h3>
+            <div class="accordion-collapse collapse" id="faq-problema" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Se o arquivo não abrir, vier incompleto ou for diferente do que você pediu, me chame no <a href="https://wa.me/5581995101122" target="_blank" rel="noopener">WhatsApp</a> que eu reenvio ou resolvo com você.
+              </div>
             </div>
           </div>
         </div>
       </div>
+    </section>
+  </main>
 
-      <!-- Botões flutuantes de redes sociais -->
-      <div class="floating-social">
-        <a class="social-icon" href="https://wa.me/5581995101122" target="_blank" title="Fale conosco no WhatsApp">
-          <img alt="WhatsApp" src="src/media/site/whatsapp-icon.png" />
-        </a>
-        <a class="social-icon" href="https://www.instagram.com/nutricomnat?igsh=MWlkenVwOHIzdWRtZw==" target="_blank"
-          title="Instagram">
-          <img alt="Instagram" src="src/media/site/instagram-icon.png" />
-        </a>
-        <a class="social-icon" href="https://www.tiktok.com/@nutricomnat?_t=8pUAAuDI0DW&amp;_r=1" target="_blank"
-          title="TikTok">
-          <img alt="TikTok" src="src/media/site/tiktok-icon.png" />
-        </a>
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-brand">resu<strong>nutri</strong></p>
+      <div class="footer-social">
+        <a href="https://wa.me/5581995101122" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/natalyamirandanutri" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@nutricomnat" target="_blank" rel="noopener">TikTok</a>
       </div>
+      <p class="version">V.20261210.8</p>
+    </div>
+  </footer>
+
+  <!-- Barra fixa do pedido -->
+  <div class="cart-bar" id="cart-bar" hidden>
+    <div class="container cart-bar-content">
+      <div aria-live="polite">
+        <span class="cart-count" id="cart-count"></span>
+        <strong class="cart-total" id="total">R$ 0,00</strong>
+      </div>
+      <button type="button" class="btn-gold" id="btn-finalizar">Finalizar pedido</button>
     </div>
   </div>
 
-  <!-- Modal Saber Mais -->
-  <div aria-hidden="true" aria-labelledby="resumoModalLabel" class="modal fade" id="resumoModal" tabindex="-1">
-    <div class="modal-dialog modal-dialog-centered">
+  <!-- Modal Detalhes (o visualizador de amostras fica dentro dele) -->
+  <div class="modal fade" id="resumoModal" tabindex="-1" aria-labelledby="resumoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
       <div class="modal-content">
         <div class="modal-header">
           <h5 class="modal-title" id="resumoModalLabel">Título</h5>
           <button aria-label="Fechar" class="btn-close" data-bs-dismiss="modal" type="button"></button>
         </div>
-        <div class="modal-body" id="resumoModalContent">
-          <!-- Conteúdo dinâmico via JS -->
+        <div class="modal-body detail">
+          <img id="detail-image" alt="" />
+          <div>
+            <p id="detail-description"></p>
+            <p class="detail-price"><s id="detail-from"></s> <strong id="detail-price"></strong></p>
+            <button type="button" class="btn-add" id="detail-add"></button>
+            <button type="button" class="detail-more" id="detail-more" hidden><b id="detail-more-text"></b> <span aria-hidden="true">&#8595;</span></button>
+            <div class="detail-samples" id="detail-samples" hidden>
+              <h6>Veja por dentro</h6>
+              <p>Toque na página para ampliar.</p>
+              <div class="sample-list" id="sample-list"></div>
+            </div>
+            <div class="detail-combo" id="detail-combo" hidden>
+              <h6 id="detail-combo-title"></h6>
+              <ul id="detail-combo-list"></ul>
+              <p id="detail-savings"></p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
+    <dialog class="viewer" id="viewer" aria-label="Amostra ampliada">
+      <button type="button" class="viewer-close" id="viewer-close" aria-label="Fechar amostra">&times;</button>
+      <img id="viewer-image" alt="" />
+      <div class="viewer-nav" id="viewer-nav">
+        <button type="button" id="viewer-prev" aria-label="Página anterior">&#8249;</button>
+        <span id="viewer-count"></span>
+        <button type="button" id="viewer-next" aria-label="Próxima página">&#8250;</button>
+      </div>
+    </dialog>
   </div>
 
-  <!-- Modal Resumo Pedido -->
-  <div aria-hidden="true" aria-labelledby="resumoResumoLabel" class="modal fade" id="resumoResumoModal" tabindex="-1">
-    <div class="modal-dialog modal-dialog-centered modal-lg">
+  <!-- Modal Resumo do Pedido -->
+  <div class="modal fade" id="pedidoModal" tabindex="-1" aria-labelledby="pedidoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="resumoResumoLabel">Resumo do Pedido</h5>
+          <h5 class="modal-title" id="pedidoModalLabel">Resumo do pedido</h5>
           <button aria-label="Fechar" class="btn-close" data-bs-dismiss="modal" type="button"></button>
         </div>
-        <div class="modal-body" id="resumoResumoContent">
-          <!-- Conteúdo do resumo do pedido -->
+        <div class="modal-body">
+          <ul class="order-list" id="order-list"></ul>
+
+          <div class="alert alert-warning" id="duplicate-warning" role="alert" hidden>
+            <p class="mb-2" id="duplicate-text"></p>
+            <button type="button" class="btn btn-sm btn-dark" id="remove-duplicates">Remover itens repetidos</button>
+          </div>
+
+          <p class="order-line">Desconto <span id="order-discount"></span></p>
+          <p class="order-line order-total">Total <span id="order-total"></span></p>
+
+          <fieldset class="payment">
+            <legend>Forma de pagamento</legend>
+            <label><input type="radio" name="formaPagamento" value="Pix" checked> Pix</label>
+            <label><input type="radio" name="formaPagamento" value="Cartão de Crédito"> Cartão de Crédito (link de
+              pagamento)</label>
+          </fieldset>
+
+          <div id="parcelas-container" hidden>
+            <label for="qtdParcelas">Parcelas: <strong><span id="valorParcelas">1</span>x</strong></label>
+            <input type="range" class="form-range" min="1" max="10" value="1" id="qtdParcelas">
+          </div>
+
+          <p class="hint">Se estiver no navegador do Instagram e o WhatsApp não abrir, toque nos três pontinhos e
+            escolha <strong>"Abrir no navegador"</strong>.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-add w-100" id="send-order">Enviar pedido no WhatsApp</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Tarja preta com botão de acesso admin -->
-  <div style="background-color: #000; padding: 10px; text-align: center;">
-    <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#adminModal">
-      Acesso ADMIN
-    </button>
-    <p>V.20261023.2</p>
-  </div>
-
-  <script src="admin-modal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
-  <script crossorigin="anonymous" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
-    src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
-  <script crossorigin="anonymous" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
 </body>
 
 </html>

@@ -2,262 +2,361 @@
     "resumos": [
         {
             "title": "Combo todos os resumos",
-            "description": "Garanta todos os resumos disponíveis no site por um preço incrível! Sendo 18 materiais pelo valor de 4 resumos! (Incluindo até os lançamentos)",
-            "price_from": 225.90,
-            "price": 49.90,
-            "category": "combo",
-            "color": "#d4a055",
-            "image": "src/media/resumos/combo_geral.jpeg",
-            "label": "combo-todos-os-resumos"
+            "description": "Garanta todos os resumos disponíveis no site por um preço incrível! Sendo 20 materiais pelo valor de 4 resumos! (Incluindo até os lançamentos)",
+            "price": 49.9,
+            "image": "src/media/otimizadas/combo_geral.jpg",
+            "label": "combo-todos-os-resumos",
+            "type": "combo",
+            "includes": [
+                "combo-lancamentos",
+                "guia_calculos_nutricionais",
+                "guia_atendimento_nutricional",
+                "mapas_mentais_nutricao",
+                "descomplicando_nutricao",
+                "nutribase",
+                "guia-dominar-nutricao",
+                "questionario_descomplicando_nutricao",
+                "resumo-introducao-a-nutricao",
+                "FlashCards_nutricao",
+                "resumo-dietoterapia",
+                "resumo-anatomia",
+                "resumo-lipideos",
+                "resumo-carboidratos",
+                "resumo-proteinas",
+                "resumo-vitaminas",
+                "resumo-citologia",
+                "resumo-fisiologia",
+                "resumo-genetica",
+                "resumo-caderno-de-questoes-de-embriologia",
+                "resumo-mapas-mentais-de-bioquimica",
+                "combo-nutricao",
+                "combo-saude"
+            ]
         },
         {
             "title": "Combo Lançamentos",
             "description": "O Combo Lançamentos inclui 8 arquivos completos: NutriBase, Descomplicando Nutrição nas Férias, Questionário de Revisão com mais de 40 questões e 10 casos clínicos, Guia Como Dominar Nutrição de Verdade, Guia de Atendimento Nutricional, Mapas Mentais de Nutrição, Flashcards e o novo Guia de Cálculos Nutricionais. — No total, são quase 350 páginas de conteúdo!",
-            "price_from": 85.90,
-            "price": 35.90,
-            "category": "combo",
-            "color": "#C91717",
-            "image": "src/media/resumos/combo_lancamentos.jpeg",
-            "label": "combo-lancamentos"
+            "price": 35.9,
+            "image": "src/media/otimizadas/combo_lancamentos.jpg",
+            "label": "combo-lancamentos",
+            "type": "combo",
+            "includes": [
+                "guia_calculos_nutricionais",
+                "guia_atendimento_nutricional",
+                "mapas_mentais_nutricao",
+                "descomplicando_nutricao",
+                "nutribase",
+                "guia-dominar-nutricao",
+                "questionario_descomplicando_nutricao",
+                "FlashCards_nutricao"
+            ]
         },
         {
             "title": "Cálculos Nutricionais",
             "description": "📗 Guia de Cálculos Nutricionais. — Aprenda a realizar os principais cálculos utilizados na Nutrição, com fórmulas, explicações e exemplos práticos! São mais de 30 páginas para facilitar seus estudos, atendimentos e estágios. 💚",
-            "price_from": 29.90,
-            "price": 16.90,
-            "category": "guia_calculos_nutricionais",
-            "color": "#15481F",
-            "image": "src/media/resumos/guia_calculos_nutricionais.jpeg",
+            "price_from": 29.9,
+            "price": 16.9,
+            "image": "src/media/otimizadas/guia_calculos_nutricionais.jpg",
             "label": "guia_calculos_nutricionais",
             "lancamento": true,
-            "premium": true
+            "type": "guia",
+            "area": "atendimento",
+            "amostras": [
+                "src/media/amostras/guia_calculos_nutricionais/1.jpg",
+                "src/media/amostras/guia_calculos_nutricionais/2.jpg"
+            ]
         },
         {
             "title": "Guia: Atendimento Nutricional",
             "description": "O Guia de Atendimento Nutricional para Estudantes foi criado exatamente para isso: te tirar da insegurança e te preparar para a prática de verdade. Esse é um material direto ao ponto, pensado para te acompanhar nos atendimentos — principalmente em estágios — com tudo o que você precisa em um só lugar.",
-            "price_from": 39.90,
-            "price": 15.90,
-            "category": "guia_atendimento_nutricional",
-            "color": "#6C9131",
-            "image": "src/media/resumos/guia_atendimento_nutricional.jpeg",
+            "price_from": 39.9,
+            "price": 15.9,
+            "image": "src/media/otimizadas/guia_atendimento_nutricional.jpg",
             "label": "guia_atendimento_nutricional",
             "lancamento": true,
-            "premium": true
+            "type": "guia",
+            "area": "atendimento",
+            "amostras": [
+                "src/media/amostras/guia_atendimento_nutricional/1.jpg",
+                "src/media/amostras/guia_atendimento_nutricional/2.jpg"
+            ]
         },
         {
             "title": "Mapas Mentais - Nutrição",
             "description": "+30 mapas mentais ilustrados para você aprender nutrição de forma visual, organizada e fácil de memorizar. 🤎 O material reúne os principais temas da faculdade, como metabolismo, carboidratos, proteínas, vitaminas, avaliação nutricional, doenças, suplementação e muito mais — tudo de forma didática e direta ao ponto. Perfeito para revisar conteúdos, estudar para provas e fortalecer sua base na nutrição. 💡",
-            "price_from": 35.90,
-            "price": 15.90,
-            "category": "mapas_mentais_nutricao",
-            "color": "#964A08",
-            "image": "src/media/resumos/mapas_mentais_nutricao.jpeg",
+            "price_from": 35.9,
+            "price": 15.9,
+            "image": "src/media/otimizadas/mapas_mentais_nutricao.jpg",
             "label": "mapas_mentais_nutricao",
             "lancamento": true,
-            "premium": true
+            "type": "guia",
+            "area": "avancado",
+            "amostras": [
+                "src/media/amostras/mapas_mentais_nutricao/1.jpg",
+                "src/media/amostras/mapas_mentais_nutricao/2.jpg"
+            ]
         },
         {
             "title": "Descomplicando Nutrição nas férias: A base que ninguém te deu.",
             "description": "O Descomplicando Nutrição é um e-book prático para estudantes de Nutrição que querem entender de verdade, sem decoreba. Em +30 páginas, você revisa os principais conteúdos da faculdade de forma leve e organizada em 30 dias, passando por fundamentos, metabolismo, avaliação nutricional, cálculos, doenças e suplementação. Perfeito para estudar nas férias e voltar mais confiante para o próximo semestre. 🤍",
-            "price_from": 39.90,
-            "price": 12.90,
-            "category": "descomplicando_nutricao",
-            "color": "#422811",
-            "image": "src/media/resumos/descomplicando_nutricao.jpeg",
+            "price_from": 39.9,
+            "price": 12.9,
+            "image": "src/media/otimizadas/descomplicando_nutricao.jpg",
             "label": "descomplicando_nutricao",
             "lancamento": true,
-            "premium": true
+            "type": "guia",
+            "area": "avancado",
+            "amostras": [
+                "src/media/amostras/descomplicando_nutricao/1.jpg",
+                "src/media/amostras/descomplicando_nutricao/2.jpg"
+            ]
         },
         {
             "title": "Nutribase: Aprenda nutrição do zero em +50 páginas.",
             "description": "O Nutribase é um e-book que ensina nutrição do zero, com explicações simples e diretas sobre os principais temas da área. Ideal para quem quer compreender e dominar a nutrição de forma prática e leve. Aprenda desde macronutrientes, como montar um planejamento alimentar até doenças, suplementos e muito mais! 🤍",
-            "price_from": 59.90,
-            "price": 14.90,
-            "category": "nutribase",
-            "color": "#CDAD6F",
-            "image": "src/media/resumos/nutribase.jpeg",
+            "price_from": 59.9,
+            "price": 14.9,
+            "image": "src/media/otimizadas/nutribase.jpg",
             "label": "nutribase",
             "lancamento": true,
-            "premium": true
+            "type": "guia",
+            "area": "avancado",
+            "amostras": [
+                "src/media/amostras/nutribase/1.jpg",
+                "src/media/amostras/nutribase/2.jpg"
+            ]
         },
         {
             "title": "Guia - Como Dominar Nutrição de Verdade!",
-            "description": "A faculdade te dá a teoria, mas não te ensina a aplicar. Esse e-book é um guia prático com tudo o que você precisa para dominar a nutrição de verdade e ter mais segurança. São mais de 30 páginas direto ao ponto, com linguagem simples e ứtil! Vem dominar nutrição! ❤️",
-            "price_from": 39.90,
-            "price": 12.90,
-            "category": "dietoterapia",
-            "color": "#D4171D",
-            "image": "src/media/resumos/guia_dominarNutricao.jpeg",
-            "label": "guia-dominar-nutricao"
+            "description": "A faculdade te dá a teoria, mas não te ensina a aplicar. Esse e-book é um guia prático com tudo o que você precisa para dominar a nutrição de verdade e ter mais segurança. São mais de 30 páginas direto ao ponto, com linguagem simples e útil! Vem dominar nutrição! ❤️",
+            "price_from": 39.9,
+            "price": 12.9,
+            "image": "src/media/otimizadas/guia_dominarNutricao.jpg",
+            "label": "guia-dominar-nutricao",
+            "type": "guia",
+            "area": "avancado",
+            "amostras": [
+                "src/media/amostras/guia-dominar-nutricao/1.jpg",
+                "src/media/amostras/guia-dominar-nutricao/2.jpg"
+            ]
         },
-
         {
             "title": "Questionário - Descomplicando Nutrição",
             "description": "Questionário Descomplicando Nutrição é um material de estudo com 24 páginas, composto por 40 questões abertas, elaboradas para promover compreensão real dos principais conteúdos da graduação em Nutrição. O material inclui explicações detalhadas e 10 casos clínicos, auxiliando o estudante a desenvolver raciocínio nutricional, integrar teoria e prática e se preparar melhor para provas e atendimentos futuros. 🤍",
-            "price_from": 15.90,
-            "price": 8.90,
-            "category": "questionario_descomplicando_nutricao",
-            "color": "#462A12",
-            "image": "src/media/resumos/questionario_descomplicando_nutricao.jpeg",
+            "price_from": 15.9,
+            "price": 8.9,
+            "image": "src/media/otimizadas/questionario_descomplicando_nutricao.jpg",
             "label": "questionario_descomplicando_nutricao",
             "lancamento": true,
-            "premium": true
+            "type": "guia",
+            "area": "avancado",
+            "amostras": [
+                "src/media/amostras/questionario_descomplicando_nutricao/1.jpg"
+            ]
         },
-
         {
             "title": "Fundamentos da Nutrição",
             "description": "Fundamentos da Nutrição é um guia prático para aprender os conceitos essenciais da Nutrição de forma simples e organizada. Nele você encontra conteúdos como alimento e nutriente, funções dos nutrientes, alimentação saudável, Guia Alimentar, Leis de Escudero, áreas de atuação do nutricionista e muito mais. Isso em 10 páginas de conteúdo!",
-            "price_from": 29.90,
-            "price": 12.90,
-            "category": "nutricao",
-            "color": "#CF7982",
-            "image": "src/media/resumos/resumo_fundamentos_da_nutricao.jpeg",
+            "price_from": 29.9,
+            "price": 12.9,
+            "image": "src/media/otimizadas/resumo_fundamentos_da_nutricao.jpg",
             "label": "resumo-introducao-a-nutricao",
             "lancamento": true,
-            "premium": true
+            "type": "resumo",
+            "area": "fundamentos",
+            "amostras": [
+                "src/media/amostras/resumo-introducao-a-nutricao/1.jpg",
+                "src/media/amostras/resumo-introducao-a-nutricao/2.jpg"
+            ]
         },
         {
             "title": "FlashCards Nutrição",
             "description": "Aprenda Nutrição de forma ativa com mais de 30 flashcards organizados por temas essenciais. Estude revisando perguntas e respostas, fixe o conteúdo com mais facilidade e fortaleça sua base!",
-            "price_from": 29.90,
-            "price": 15.90,
-            "category": "FlashCards_nutricao",
-            "color": "#CD9E25",
-            "image": "src/media/resumos/FlashCards_nutricao.jpeg",
+            "price_from": 29.9,
+            "price": 15.9,
+            "image": "src/media/otimizadas/FlashCards_nutricao.jpg",
             "label": "FlashCards_nutricao",
             "lancamento": true,
-            "premium": true
+            "type": "guia",
+            "area": "avancado",
+            "amostras": [
+                "src/media/amostras/FlashCards_nutricao/1.jpg",
+                "src/media/amostras/FlashCards_nutricao/2.jpg"
+            ]
         },
         {
             "title": "Dietoterapia",
             "description": "Principais conceitos, estratégias terapêuticas e doenças com abordagem dietoterápica. Um resumo direto e objetivo para revisar os fundamentos da intervenção nutricional em diferentes condições clínicas.",
-            "price_from": 29.90,
-            "price": 12.90,
-            "category": "dietoterapia",
-            "color": "#80B0CE",
-            "image": "src/media/resumos/resumo_dietoterapia.png",
-            "label": "resumo-dietoterapia"
+            "price_from": 29.9,
+            "price": 12.9,
+            "image": "src/media/otimizadas/resumo_dietoterapia.jpg",
+            "label": "resumo-dietoterapia",
+            "type": "resumo",
+            "area": "atendimento",
+            "amostras": [
+                "src/media/amostras/resumo-dietoterapia/1.jpg"
+            ]
         },
         {
             "title": "Anatomia",
             "description": "Apostila completa sobre os sistemas do corpo humano, seus componentes e funções, com imagens perfeitas para potencializar os seus estudos.",
-            "price_from": 19.90,
-            "price": 11.90,
-            "category": "anatomia",
-            "color": "#05B93D",
-            "image": "src/media/resumos/resumo_anatomia.jpg",
-            "label": "resumo-anatomia"
+            "price_from": 19.9,
+            "price": 11.9,
+            "image": "src/media/otimizadas/resumo_anatomia.jpg",
+            "label": "resumo-anatomia",
+            "type": "resumo",
+            "area": "saude",
+            "amostras": [
+                "src/media/amostras/resumo-anatomia/1.jpg"
+            ]
         },
         {
             "title": "Lípideos",
             "description": "Entenda os lipídeos de uma vez só! Resumo completo sobre suas funções, metabolismo, digestão, os seus tipos e muito mais!",
-            "price_from": 15.90,
-            "price": 5.90,
-            "category": "lipideos",
-            "color": "#B74545",
-            "image": "src/media/resumos/resumo_lipidios.png",
-            "label": "resumo-lipideos"
+            "price_from": 15.9,
+            "price": 5.9,
+            "image": "src/media/otimizadas/resumo_lipidios.jpg",
+            "label": "resumo-lipideos",
+            "type": "resumo",
+            "area": "fundamentos",
+            "amostras": [
+                "src/media/amostras/resumo-lipideos/1.jpg"
+            ]
         },
         {
             "title": "Carboidratos",
             "description": "Entenda de uma vez só Resumo completo sobre Carboidratos! Suas funções, metabolismo, digestão, os seus tipos e muito mais.",
-            "price_from": 15.90,
-            "price": 5.90,
-            "category": "carboidratos",
-            "color": "#B74545",
-            "image": "src/media/resumos/resumo_carboidratos.png",
-            "label": "resumo-carboidratos"
+            "price_from": 15.9,
+            "price": 5.9,
+            "image": "src/media/otimizadas/resumo_carboidratos.jpg",
+            "label": "resumo-carboidratos",
+            "type": "resumo",
+            "area": "fundamentos",
+            "amostras": [
+                "src/media/amostras/resumo-carboidratos/1.jpg"
+            ]
         },
         {
             "title": "Proteínas",
             "description": "Proteínas de uma forma muito mais fácil de aprender! Resumo completo sobre suas funções, metabolismo, digestão, os seus tipos e muito mais.",
-            "price_from": 15.90,
-            "price": 5.90,
-            "category": "proteinas",
-            "color": "#B74545",
-            "image": "src/media/resumos/resumo_proteinas.png",
-            "label": "resumo-proteinas"
+            "price_from": 15.9,
+            "price": 5.9,
+            "image": "src/media/otimizadas/resumo_proteinas.jpg",
+            "label": "resumo-proteinas",
+            "type": "resumo",
+            "area": "fundamentos",
+            "amostras": [
+                "src/media/amostras/resumo-proteinas/1.jpg"
+            ]
         },
         {
             "title": "Vitaminas",
             "description": "Vitaminas de uma forma incrível! Introdução, definição, funções, fontes, deficiências, toxidades, interações e muito mais.",
-            "price_from": 15.90,
-            "price": 5.90,
-            "category": "vitaminas",
-            "color": "#EF5B5B",
-            "image": "src/media/resumos/resumo_vitaminas.jpg",
-            "label": "resumo-vitaminas"
+            "price_from": 15.9,
+            "price": 5.9,
+            "image": "src/media/otimizadas/resumo_vitaminas.jpg",
+            "label": "resumo-vitaminas",
+            "type": "resumo",
+            "area": "fundamentos",
+            "amostras": [
+                "src/media/amostras/resumo-vitaminas/1.jpg"
+            ]
         },
         {
             "title": "Citologia",
             "description": "A Citologia resumida da melhor forma! Entenda citologia de uma vez por todas.",
-            "price_from": 19.90,
-            "price": 9.90,
-            "category": "citologia",
-            "color": "#6392A6",
-            "image": "src/media/resumos/resumo_citologia.png",
-            "label": "resumo-citologia"
+            "price_from": 19.9,
+            "price": 9.9,
+            "image": "src/media/otimizadas/resumo_citologia.jpg",
+            "label": "resumo-citologia",
+            "type": "resumo",
+            "area": "saude",
+            "amostras": [
+                "src/media/amostras/resumo-citologia/1.jpg"
+            ]
         },
         {
             "title": "Fisiologia",
             "description": "Entende uma vez por todas à Introdução de Fisiologia e Sistema Nervoso.",
-            "price_from": 19.90,
-            "price": 9.90,
-            "category": "fisiologia",
-            "color": "#F9954F",
-            "image": "src/media/resumos/resumo_fisiologia.png",
-            "label": "resumo-fisiologia"
+            "price_from": 19.9,
+            "price": 9.9,
+            "image": "src/media/otimizadas/resumo_fisiologia.jpg",
+            "label": "resumo-fisiologia",
+            "type": "resumo",
+            "area": "saude",
+            "amostras": [
+                "src/media/amostras/resumo-fisiologia/1.jpg"
+            ]
         },
         {
             "title": "Genética",
             "description": "Entenda sobre os genes, cromossomos, DNA, RNA e tudo que é de mais importante na genética Humana!",
-            "price_from": 19.90,
-            "price": 9.90,
-            "category": "genetica",
-            "color": "#F0829A",
-            "image": "src/media/resumos/resumo_genetica.png",
-            "label": "resumo-genetica"
+            "price_from": 19.9,
+            "price": 9.9,
+            "image": "src/media/otimizadas/resumo_genetica.jpg",
+            "label": "resumo-genetica",
+            "type": "resumo",
+            "area": "saude",
+            "amostras": [
+                "src/media/amostras/resumo-genetica/1.jpg"
+            ]
         },
         {
             "title": "Caderno de Questões de Embriologia",
             "description": "Aprenda praticando a Embriologia com +20 questões sobre o assunto!",
-            "price_from": 19.90,
-            "price": 8.90,
-            "category": "embriologia",
-            "color": "#834B64",
-            "image": "src/media/resumos/resumo_embriologia.png",
-            "label": "resumo-caderno-de-questoes-de-embriologia"
+            "price_from": 19.9,
+            "price": 8.9,
+            "image": "src/media/otimizadas/resumo_embriologia.jpg",
+            "label": "resumo-caderno-de-questoes-de-embriologia",
+            "type": "resumo",
+            "area": "saude",
+            "amostras": [
+                "src/media/amostras/resumo-caderno-de-questoes-de-embriologia/1.jpg"
+            ]
         },
         {
             "title": "Mapas Mentais de Bioquímica",
             "description": "Já ficou um tempão parado tentando aprender bioquímica e não conseguiu? Você precisa dos meus mapas mentais! Entenda Ciclo de Krebs, Glicólise, Metabolismo, Digestão e muito mais!",
-            "price_from": 19.90,
-            "price": 9.90,
-            "category": "mapa_mentais",
-            "color": "#F05667",
-            "image": "src/media/resumos/mapas_bioquimica.png",
-            "label": "resumo-mapas-mentais-de-bioquimica"
+            "price_from": 19.9,
+            "price": 9.9,
+            "image": "src/media/otimizadas/mapas_bioquimica.jpg",
+            "label": "resumo-mapas-mentais-de-bioquimica",
+            "type": "resumo",
+            "area": "saude",
+            "amostras": [
+                "src/media/amostras/resumo-mapas-mentais-de-bioquimica/1.jpg"
+            ]
         },
-
         {
             "title": "Combo Nutrição",
             "description": "Tenha acesso aos resumos de Introdução à Nutrição, Proteínas, Carboidratos, Lípideos, Vitaminas e Mapas Mentais de Bioquímica por um preço incrível!",
-            "price_from": 79.90,
-            "price": 25.90,
-            "category": "combo",
-            "color": "#91444b",
-            "image": "src/media/resumos/combo_nutricao.jpeg",
-            "label": "combo-nutricao"
+            "price": 25.9,
+            "image": "src/media/otimizadas/combo_nutricao.jpg",
+            "label": "combo-nutricao",
+            "type": "combo",
+            "includes": [
+                "resumo-introducao-a-nutricao",
+                "resumo-proteinas",
+                "resumo-carboidratos",
+                "resumo-lipideos",
+                "resumo-vitaminas",
+                "resumo-mapas-mentais-de-bioquimica"
+            ]
         },
         {
             "title": "Combo Saúde",
             "description": "Tenha acesso aos resumos de citologia, fisiologia, anatomia, genética e embriologia por um preço incrível!",
-            "price_from": 79.90,
-            "price": 25.90,
-            "category": "combo",
-            "color": "#48768a",
-            "image": "src/media/resumos/combo_saude.jpeg",
-            "label": "combo-saude"
+            "price": 25.9,
+            "image": "src/media/otimizadas/combo_saude.jpg",
+            "label": "combo-saude",
+            "type": "combo",
+            "includes": [
+                "resumo-citologia",
+                "resumo-fisiologia",
+                "resumo-anatomia",
+                "resumo-genetica",
+                "resumo-caderno-de-questoes-de-embriologia"
+            ]
         }
     ]
 }
